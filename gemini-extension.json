@@ -1,0 +1,12 @@
+{
+  "name": "sendhq",
+  "version": "1.0.0",
+  "description": "SendHQ — Transactional Email, Custom Domain Inbox & Deliverability MCP extension for Gemini CLI",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "sendhq": {
+      "httpUrl": "https://mcp.sendhq.cc/mcp",
+      "description": "SendHQ remote MCP server (Streamable HTTP, OAuth 2.1 + PKCE)"
+    }
+  }
+}
